@@ -14,7 +14,7 @@
       "pads": 0.6499999761581421,
       "shapes": 1.0,
       "tracks": 1.0,
-      "vias": 0.17000000178813934,
+      "vias": 0.6399999856948853,
       "zones": 0.8100000023841858
     },
     "prototype_zone_fills": false,
@@ -52,7 +52,7 @@
       "conflict_shadows",
       "shapes"
     ],
-    "visible_layers": "00000000_00000000_00000000_aa0a00e5",
+    "visible_layers": "00000000_00000000_00000000_aa0a22f7",
     "zone_display_mode": 0
   },
   "git": {
@@ -95,18 +95,18 @@
       11
     ],
     "col_widths": [
-      78,
-      74,
-      103,
-      84,
-      89,
+      98,
+      93,
+      129,
       105,
-      90,
-      89,
-      49,
-      50,
+      111,
+      131,
+      113,
+      111,
       61,
-      61
+      63,
+      76,
+      76
     ],
     "custom_group_rules": [],
     "expanded_rows": [],
